@@ -1,5 +1,10 @@
 1. TASK: IntChecker.Run.lua - create multi string BSD format hash file for file list or directory tree.
     _STATUS: Started 28.09.2019 - work in progress, status - internal experimental concept draft_ 
 
+released function for selected/not selected file list in to some folder:
+
+![example](https://b.radikal.ru/b28/1910/50/e2d798210e21.png)
+
+other work in progress...
 
 ***
