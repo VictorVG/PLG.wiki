@@ -7,4 +7,6 @@ released function for selected/not selected file list in to some folder:
 
 other work in progress...
 
+[**IntChecker.Run.lua v1.5.0**](https://github.com/lazyhamster/IntChecker/issues/18)
+
 ***
