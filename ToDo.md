@@ -9,4 +9,6 @@ other work in progress...
 
 [**IntChecker.Run.lua v1.5.0**](https://github.com/lazyhamster/IntChecker/issues/18)
 
+Added in to v1.6.0 - calculation of hashes for a user-specified file or directory tree.
+
 ***
