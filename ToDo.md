@@ -9,6 +9,8 @@ other work in progress...
 
 [**IntChecker.Run.lua v1.5.0**](https://github.com/lazyhamster/IntChecker/issues/18)
 
-Added in to v1.6.0 - calculation of hashes for a user-specified file or directory tree.
+Added in to [**v1.6.0**](https://github.com/VictorVG/PLG/releases/tag/IntCheckerLua-160) - calculation of hashes for a user-specified file or directory tree.
+
+The wizard displays a request for the path to an arbitrary file or directory outside the panel and considers hashes for them. For directories are recursively recurs from the one specified by the user. The format for writing a GNU or BSD UNIX hash file. If possible, eliminate errors by checking the existence of a user-specified file or directory. UNC paths are supported.
 
 ***
